@@ -1,0 +1,21 @@
+# Requirements for Bank Transaction ML Project
+# Install with: pip install -r requirements.txt
+
+# Core Data Science
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Machine Learning
+scikit-learn==1.7.0  # Specific version as recommended by Dicoding
+joblib>=1.2.0
+
+# Clustering Visualization
+yellowbrick>=1.5.0
+
+# Optional: For Jupyter notebooks
+jupyter>=1.0.0
+ipykernel>=6.0.0
