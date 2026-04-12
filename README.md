@@ -197,6 +197,14 @@ yellowbrick>=1.5.0
 - Dataset harus di-download dari Google Drive link yang disediakan di instruksi submission
 - Project ini menggunakan template "Fill in the Blanks" dari Dicoding
 
+## Security & Maintenance
+- Keep `dataset/`, `models/`, and `notebook/` outputs local (do not commit `.ipynb` outputs) unless sanitized.
+- Dependabot monitors `requirements.txt` via `.github/dependabot.yml` (pip).
+- Report vulnerabilities via GitHub Issue `security` label or email `sc@vspatabuga.io`.
+
+## License
+Creative Commons Attribution-ShareAlike 4.0 International © 2026 Virgiawan Sagarmata Patabuga.
+
 ---
 
 ## 📜 License
